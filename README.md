@@ -1,8 +1,11 @@
 # Welcome to My GitHub!
 
-I am a Computer Science PhD student at [Clemson University](https://www.clemson.edu/) in the [TigerSec Laboratory](https://mpese.com/lab/). My research focuses on artificial intelligence (AI), machine learning (ML), autonomous systems, and cybersecurity.
+I am a Computer Science PhD student at [Clemson University](https://www.clemson.edu/) in the [TigerSec Laboratory](https://mpese.com/lab/). 
+Prior to joining Clemson, I earned my Bachelor of Science in Computer Science from [Grand Valley State University (GVSU)](https://www.gvsu.edu/) in 2026, with minors in Mathematics and Cybersecurity.
 
-Currently, I study the security and reliability of autonomous vehicles, focusing on how vehicles combine sensor data and share perception information. My broader research interests include the development of autonomous systems operating on the ground, in the air, and in space.
+My research focuses on artificial intelligence (AI), machine learning (ML), autonomous systems, and cybersecurity.
+Currently, I study the security and reliability of autonomous vehicles, specifically in the areas of sensor fusion and cooperative perception. 
+My broader research interests include the development of autonomous systems operating on the ground, in the air, and in space.
 
 I am grateful to receive support for my doctoral studies through the [Department of Energy Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/).
 
